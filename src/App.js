@@ -1,24 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Header from "./components/header";
+import Hero from './components/hero';
+import About from './components/about';
+import Skills from './components/skills.js';
+import Experience from './components/experience.js';
+import Education from './components/education.js';
+import Certifications from './components/certifications.js';
+import Contact from './components/contact.js';
+import Footer from './components/footer.js';
+import Box from '@mui/material/Box';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Box sx={{ minHeight: '100vh', bgcolor: 'background.paper' }}>
+      <Header />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Education />
+        <Certifications />
+        <Contact />
+      </main>
+      <Footer />
+    </Box>
   );
 }
 
